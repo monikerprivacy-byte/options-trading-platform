@@ -1,0 +1,21 @@
+duckdb>=1.5.0
+yfinance>=1.3.0
+pandas>=2.2.0
+numpy>=1.26.0
+requests>=2.32.0
+matplotlib>=3.8.0
+mplfinance>=0.12.10
+websocket-client>=1.8.0
+keyring>=25.0.0
+fyers-apiv3>=3.0.0
+scipy>=1.14.0
+curl-cffi>=0.7.0
+pre-commit>=3.7.0
+ruff>=0.4.8
+pytest>=8.2.0
+
+# Web server (replaces PyQt6)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+websockets>=13.0
+apscheduler>=3.10.0
